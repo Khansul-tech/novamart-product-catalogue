@@ -1,7 +1,7 @@
 
 # NovaMart | Premium Shopping
 
-🔗 **Live Website:** [Visit NovaMart]()
+🔗 **Live Website:** [Visit NovaMart](https://khansul-tech.github.io/novamart-product-catalogue/)
 
 ## About
 An interactive product catalogue built using HTML, CSS, JavaScript and JSON.
